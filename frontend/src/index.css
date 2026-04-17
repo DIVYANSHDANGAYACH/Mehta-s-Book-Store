@@ -1,0 +1,28 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  @apply bg-base text-cream font-body antialiased;
+}
+
+.glass-card {
+  @apply border border-white/10 bg-white/[0.03] backdrop-blur-md;
+}
+
+.gold-text {
+  @apply bg-gradient-to-r from-yellow-200 via-gold to-yellow-500 bg-clip-text text-transparent;
+}
+
+.section-shell {
+  @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+}
+
